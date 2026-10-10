@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free Estimate | RMR Powerwash</title>
+  <meta name="description" content="Request a free pressure washing estimate from RMR Powerwash in Whippany, NJ." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2C16 2 6 13.5 6 20a10 10 0 0 0 20 0C26 13.5 16 2 16 2z' fill='%2300b4d8'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a href="index.html" class="logo" aria-label="RMR Powerwash home">
+        <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <defs><linearGradient id="lg-drop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ee7ff"/><stop offset="1" stop-color="#0077b6"/></linearGradient></defs>
+          <path d="M20 3C20 3 8 17 8 25a12 12 0 0 0 24 0C32 17 20 3 20 3z" fill="url(#lg-drop)"/>
+          <path d="M14 26a6 6 0 0 0 6 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none" opacity=".85"/>
+        </svg>
+        <span class="logo-text">RMR <strong>Powerwash</strong></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="services.html">Services</a>
+        <a href="residential.html">Residential</a>
+        <a href="commercial.html">Commercial</a>
+        <a href="results.html">Results</a>
+        <a href="service-area.html">Service Area</a>
+        <a href="faq.html">FAQ</a>
+        <a href="quote.html" class="btn btn-primary btn-sm nav-cta active">Free Estimate</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section quote-section quote-page">
+      <div class="hero-bg" aria-hidden="true"><div class="glow glow-1"></div><div class="glow glow-2"></div><div class="bubbles"></div></div>
+      <div class="container quote">
+        <div class="quote-copy">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span aria-current="page">Free Estimate</span></nav>
+          <h1>Let's make it <span class="shine">shine</span>.</h1>
+          <p>Tell us a little about your property and we'll get back to you with a <strong>free, no-obligation estimate</strong>, usually within one business day. No cost, no pressure.</p>
+          <div class="contact-list">
+            <a href="tel:+19733496750"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> (973) 349-6750</a>
+            <a href="mailto:rmrpowerwash@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg> rmrpowerwash@gmail.com</a>
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg> Whippany, New Jersey</span>
+          </div>
+        </div>
+
+        <form class="quote-form" id="quote-form" novalidate>
+          <div class="seg" role="radiogroup" aria-label="Property type">
+            <input type="radio" name="type" id="t-res" value="Residential" checked />
+            <label for="t-res">Residential</label>
+            <input type="radio" name="type" id="t-com" value="Commercial" />
+            <label for="t-com">Commercial</label>
+            <span class="seg-pill" aria-hidden="true"></span>
+          </div>
+          <div class="row">
+            <label class="field"><span>Name</span><input type="text" name="name" autocomplete="name" required /></label>
+            <label class="field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel" required /></label>
+          </div>
+          <div class="row">
+            <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required /></label>
+            <label class="field"><span>Town / ZIP</span><input type="text" name="town" autocomplete="postal-code" required /></label>
+          </div>
+          <fieldset class="chips">
+            <legend>What do you need cleaned?</legend>
+            <label><input type="checkbox" name="services" value="Pressure washing" /><span>Pressure washing</span></label><label><input type="checkbox" name="services" value="Roof cleaning" /><span>Roof cleaning</span></label><label><input type="checkbox" name="services" value="Gutter cleaning" /><span>Gutters</span></label><label><input type="checkbox" name="services" value="Window cleaning" /><span>Windows</span></label><label><input type="checkbox" name="services" value="House washing" /><span>House wash</span></label><label><input type="checkbox" name="services" value="Deck / fence / patio" /><span>Deck / fence / patio</span></label>
+          </fieldset>
+          <label class="field">
+            <span>Anything else? <em>(optional)</em></span>
+            <textarea name="message" rows="3" placeholder="Approximate size, problem areas, preferred dates..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-block">Get my free estimate</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo logo-footer">
+          <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 3C20 3 8 17 8 25a12 12 0 0 0 24 0C32 17 20 3 20 3z" fill="url(#lg-drop)"/>
+          <path d="M14 26a6 6 0 0 0 6 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none" opacity=".85"/>
+        </svg>
+          <span class="logo-text">RMR <strong>Powerwash</strong></span>
+        </a>
+        <p>Exterior cleaning for homes and businesses. Based in Whippany, serving all of New Jersey and nearby states.</p>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html#pressure-washing">Pressure Washing</a></li>
+          <li><a href="services.html#roof-cleaning">Roof Cleaning</a></li>
+          <li><a href="services.html#gutter-cleaning">Gutter Cleaning</a></li>
+          <li><a href="services.html#window-cleaning">Window Cleaning</a></li>
+          <li><a href="services.html#house-washing">House Washing</a></li>
+          <li><a href="services.html#decks-fences-patios">Decks &amp; Patios</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="residential.html">Residential</a></li>
+          <li><a href="commercial.html">Commercial</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="service-area.html">Service Area</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="quote.html">Free Estimate</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+19733496750">(973) 349-6750</a></li>
+          <li><a href="mailto:rmrpowerwash@gmail.com">rmrpowerwash@gmail.com</a></li>
+          <li>Whippany, NJ 07981</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span id="year"></span> RMR Powerwash. All rights reserved.</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
