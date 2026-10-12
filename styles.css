@@ -76,7 +76,7 @@ strong { font-weight: 700; }
 .tag-light { border-color: var(--paper); }
 .tag-light b { background: var(--blue); color: #fff; }
 .drag-hint {
-  margin-top: 20px; display: flex; align-items: center; gap: 10px;
+  margin-top: 20px; display: flex; align-items: center; justify-content: center; gap: 10px;
   font: 800 26px/1 var(--display); text-transform: uppercase; letter-spacing: .02em; color: var(--blue);
 }
 .drag-hint span { font-family: var(--body); font-weight: 700; font-size: 20px; animation: nudge 1.6s ease-in-out infinite; }
@@ -110,8 +110,7 @@ strong { font-weight: 700; }
   content: ""; position: absolute; right: -8px; bottom: -8px; width: 26px; height: 14px;
   background: var(--blue); transform: rotate(-38deg);
 }
-.logo-word { display: flex; flex-direction: column; font: 800 22px/.9 var(--display); text-transform: uppercase; letter-spacing: .03em; }
-.logo-word small { font: 600 10px/1 var(--label); letter-spacing: .14em; color: var(--ink-soft); margin-top: 5px; }
+.logo-word { font: 800 28px/1 var(--display); text-transform: uppercase; letter-spacing: .03em; }
 .nav-links { display: flex; align-items: center; gap: 26px; }
 .nav-links a:not(.btn) {
   position: relative; font: 600 13px/1 var(--body); text-transform: uppercase; letter-spacing: .07em;
@@ -541,7 +540,6 @@ strong { font-weight: 700; }
   .contact-list dd { font-size: 21px; }
   .cta-band { padding: 72px 0; }
   .footer-grid { grid-template-columns: 1fr; }
-  .logo-word small { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
