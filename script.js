@@ -66,19 +66,31 @@
   });
 
   // Reveal on scroll
-  const io = new IntersectionObserver(
-    (entries) => entries.forEach((e) => {
-      if (e.isIntersecting) {
-        e.target.classList.add("in");
-        io.unobserve(e.target);
-      }
-    }),
-    { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
-  );
-  document.querySelectorAll(".reveal").forEach((el, i) => {
-    el.style.transitionDelay = `${(i % 3) * 90}ms`;
-    io.observe(el);
-  });
+  const reveals = document.querySelectorAll(".reveal");
+  const showAll = () => reveals.forEach((el) => el.classList.add("in"));
+  if ("IntersectionObserver" in window) {
+    let observing = false;
+    const io = new IntersectionObserver(
+      (entries) => {
+        observing = true;
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add("in");
+            io.unobserve(e.target);
+          }
+        });
+      },
+      { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
+    );
+    reveals.forEach((el, i) => {
+      el.style.transitionDelay = `${(i % 3) * 90}ms`;
+      io.observe(el);
+    });
+    // Some embedded viewers never report intersections; don't leave content hidden there
+    setTimeout(() => { if (!observing) showAll(); }, 1500);
+  } else {
+    showAll();
+  }
 
   // Quote form
   const form = document.getElementById("quote-form");
