@@ -7,8 +7,8 @@
   <meta name="description" content="Before and after siding, roof and paver cleaning results." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230c1b30'/%3E%3Cpath d='M18 32 32 18v8l-6 6z' fill='%231657e8'/%3E%3Cpath d='M8 7h9a5 5 0 0 1 1 9.9L22 24h-4l-3.6-7H12v7H8zm4 3.5v3h4.5a1.5 1.5 0 0 0 0-3z' fill='%23ffffff'/%3E%3C/svg%3E" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Ccircle cx='17' cy='17' r='17' fill='%23111111'/%3E%3Cpath d='M17 7.5s-6.2 7-6.2 11.4a6.2 6.2 0 0 0 12.4 0C23.2 14.5 17 7.5 17 7.5z' fill='%23ffffff'/%3E%3Cpath d='M14.2 19.6a2.9 2.9 0 0 0 2.6 2.6' fill='none' stroke='%23111111' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -16,8 +16,7 @@
   <header class="site-header" id="top">
     <div class="container nav">
       <a href="index.html" class="logo" aria-label="RMR Powerwash home">
-        <span class="logo-mark">RMR</span>
-        <span class="logo-word">Powerwash</span>
+        <svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><circle class="logo-disc" cx="17" cy="17" r="17" /><path class="logo-drop" d="M17 7.5s-6.2 7-6.2 11.4a6.2 6.2 0 0 0 12.4 0C23.2 14.5 17 7.5 17 7.5z" /><path class="logo-shine" d="M14.2 19.6a2.9 2.9 0 0 0 2.6 2.6" /></svg><span class="logo-name">RMR<span>Powerwash</span></span>
       </a>
       <nav class="nav-links" id="nav-links" aria-label="Main">
         <a href="services.html">Services</a>
@@ -35,12 +34,13 @@
   </header>
 
   <main>
-    <section class="page-head">
-      <div class="wash" aria-hidden="true"></div><div class="wash-edge" aria-hidden="true"></div>
+    <section class="page-head banner">
+      <img class="page-bg" src="images/pavers-washing.jpg" alt="" />
+      <div class="page-shade" aria-hidden="true"></div>
       <div class="container">
         <div>
           <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span aria-current="page">Results</span></nav>
-          <h1>See the difference.</h1>
+          <h1>See the <em>difference.</em></h1>
           <p class="lead">Real before-and-after photos. Drag the slider to compare.</p>
         </div>
       </div>
@@ -60,11 +60,11 @@
             </div>
             <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after" />
           </div>
-            <p class="drag-hint"><span aria-hidden="true">&larr;</span> Drag to see the difference! <span aria-hidden="true">&rarr;</span></p>
+            <p class="drag-hint"><span aria-hidden="true">&larr;</span> Drag to compare <span aria-hidden="true">&rarr;</span></p>
           </div>
           <div class="result-copy">
-            <p class="tag"><b>01</b><span>House washing</span></p>
-            <h2>Green algae, gone.</h2>
+            <p class="tag">House washing</p>
+            <h2>Green algae, <em>gone.</em></h2>
             <p class="sub">The shady sides of New Jersey homes grow green algae and mildew fast. A low-pressure soft wash kills it at the root and rinses it away, with no high pressure against your siding.</p>
             <ul class="checks"><li>Low-pressure soft wash</li><li>Safe for vinyl, aluminum and wood</li><li>Plants rinsed before and after</li></ul>
           </div>
@@ -75,21 +75,21 @@
     <section class="section section-alt">
       <div class="container">
         <div class="sec-head reveal">
-          <p class="tag"><b>02</b><span>Mid-job</span></p>
-          <h2>Caught in the act.</h2>
+          <p class="tag">Mid-job</p>
+          <h2>Caught in the <em>act.</em></h2>
           <p class="sub">Photos taken partway through a wash. Everything on the clean side of the line is what was hiding under the grime.</p>
         </div>
         <div class="results-grid">
           <div class="reveal">
             <figure class="frame">
               <img src="images/roof-softwash.jpg" alt="Asphalt shingle roof partway through a soft wash, with dark algae on one side and clean red shingles on the other" loading="lazy" />
-              <figcaption>Fig. 02 &mdash; Roof soft wash: black algae lifting off asphalt shingles</figcaption>
+              <figcaption>Roof soft wash: black algae lifting off asphalt shingles</figcaption>
             </figure>
           </div>
           <div class="reveal">
             <figure class="frame">
               <img src="images/pavers-washing.jpg" alt="Block paving with moss in the joints being washed" loading="lazy" />
-              <figcaption>Fig. 03 &mdash; Paver patio: moss and staining blasted out of the joints</figcaption>
+              <figcaption>Paver patio: moss and staining blasted out of the joints</figcaption>
             </figure>
           </div>
         </div>
@@ -98,7 +98,7 @@
 
     <section class="cta-band">
       <div class="container">
-        <h2 class="reveal">Free estimates.<br />Zero pressure.</h2>
+        <h2 class="reveal">Free estimates.<br />Zero <em>pressure.</em></h2>
         <p class="cta-aside reveal">(Well, except from the washer.) Clear, upfront pricing at no cost, usually the same day.</p>
         <div class="actions reveal">
           <a href="quote.html" class="btn btn-ink">Get a Free Estimate <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
@@ -110,7 +110,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p class="footer-word" aria-hidden="true">RMR Powerwash<span>.</span></p>
+      <p class="footer-word" aria-hidden="true"><svg class="logo-mark" viewBox="0 0 34 34" aria-hidden="true"><circle class="logo-disc" cx="17" cy="17" r="17" /><path class="logo-drop" d="M17 7.5s-6.2 7-6.2 11.4a6.2 6.2 0 0 0 12.4 0C23.2 14.5 17 7.5 17 7.5z" /><path class="logo-shine" d="M14.2 19.6a2.9 2.9 0 0 0 2.6 2.6" /></svg><span class="logo-name">RMR<span>Powerwash</span></span></p>
       <div class="footer-grid">
         <div>
           <p class="footer-blurb">Exterior cleaning for homes and businesses. Based in Whippany, serving all of New Jersey and nearby states.</p>

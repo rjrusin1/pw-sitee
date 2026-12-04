@@ -18,19 +18,8 @@
   toggle.addEventListener("click", () => setMenu(!document.body.classList.contains("menu-open")));
   document.querySelectorAll(".nav-links a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
 
-  // Floating bubbles in the hero
-  const bubbles = document.querySelector(".bubbles");
-  if (bubbles) {
-    for (let i = 0; i < 18; i++) {
-      const b = document.createElement("span");
-      const size = 6 + Math.random() * 22;
-      b.style.width = b.style.height = `${size}px`;
-      b.style.left = `${Math.random() * 100}%`;
-      b.style.animationDuration = `${9 + Math.random() * 12}s`;
-      b.style.animationDelay = `${-Math.random() * 20}s`;
-      bubbles.appendChild(b);
-    }
-  }
+  // Header wash animation: skip it (and its grime) for reduced-motion users
+  if (reducedMotion) document.querySelectorAll(".page-bg .dirt").forEach((g) => g.remove());
 
   // Before / after sliders
   document.querySelectorAll(".ba").forEach((ba) => {
@@ -42,24 +31,33 @@
       setPos(e.target.value);
     });
 
-    // Gentle wiggle the first time a slider scrolls into view, so it reads as interactive
+    // The first time a slider scrolls into view, start it fully dirty, wash all
+    // the way across to show the clean result, then settle in the middle
     if (reducedMotion) return;
-    const wiggle = () => {
+    setPos(100);
+    range.value = 100;
+    const ease = (p) => (p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2);
+    const WASH = 2400, HOLD = 700, SETTLE = 1000;
+    const wash = () => {
       const start = performance.now();
+      ba.classList.add("washing");
       const step = (t) => {
-        if (touched) return;
-        const p = Math.min((t - start) / 2200, 1);
-        const v = 50 + Math.sin(p * Math.PI * 2) * 30 * (1 - p);
+        if (touched) return ba.classList.remove("washing");
+        const e = t - start;
+        let v;
+        if (e < WASH) v = 100 - 100 * ease(e / WASH);
+        else if (e < WASH + HOLD) { v = 0; ba.classList.remove("washing"); }
+        else v = 50 * ease(Math.min((e - WASH - HOLD) / SETTLE, 1));
         setPos(v);
         range.value = v;
-        if (p < 1) requestAnimationFrame(step);
+        if (e < WASH + HOLD + SETTLE) requestAnimationFrame(step);
       };
       requestAnimationFrame(step);
     };
     const seen = new IntersectionObserver(([entry]) => {
       if (entry.isIntersecting) {
         seen.disconnect();
-        setTimeout(wiggle, 600);
+        setTimeout(wash, 400);
       }
     }, { threshold: 0.5 });
     seen.observe(ba);
