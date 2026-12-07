@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <title>RMR Powerwash</title>
+  <circle cx="60" cy="60" r="60" fill="#111111"/>
+  <g transform="translate(60 62) scale(1.35) translate(-60 -62)">
+  <path d="M60 64 L44 34 L76 34 Z" fill="#ffffff" fill-opacity=".25"/>
+  <g stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 4"><line x1="58" y1="60" x2="47" y2="37"/><line x1="60" y1="60" x2="60" y2="35"/><line x1="62" y1="60" x2="73" y2="37"/></g>
+  <rect x="56.5" y="64" width="7" height="6" rx="1.5" fill="#ffffff"/>
+  <rect x="58.4" y="69" width="3.2" height="20" fill="#ffffff"/>
+  </g>
+</svg>
