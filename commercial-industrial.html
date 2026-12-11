@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Commercial Exterior Cleaning | RMR Powerwash</title>
-  <meta name="description" content="Commercial exterior cleaning for storefronts, office parks, HOAs and multi-family properties across New Jersey." />
+  <title>Industrial &amp; Warehouse Exterior Cleaning | RMR Powerwash</title>
+  <meta name="description" content="Exterior cleaning for warehouses, distribution centers and industrial buildings across New Jersey." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="RMR Powerwash" />
-  <meta property="og:title" content="Commercial Exterior Cleaning | RMR Powerwash" />
-  <meta property="og:description" content="Commercial exterior cleaning for storefronts, office parks, HOAs and multi-family properties across New Jersey." />
+  <meta property="og:title" content="Industrial &amp; Warehouse Exterior Cleaning | RMR Powerwash" />
+  <meta property="og:description" content="Exterior cleaning for warehouses, distribution centers and industrial buildings across New Jersey." />
   <meta property="og:image" content="images/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -18,7 +18,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
   <link rel="icon" href="images/logo/rmr-icon-black.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="images/logo/rmr-icon-black-512.png" />
-  <link rel="stylesheet" href="styles.css?v=14" />
+  <link rel="stylesheet" href="styles.css?v=21" />
 </head>
 <body>
 
@@ -30,10 +30,18 @@
       <nav class="nav-links" id="nav-links" aria-label="Main">
         <a href="services.html">Services</a>
         <a href="residential.html">Residential</a>
-        <a href="commercial.html" class="active" aria-current="page">Commercial</a>
+        <div class="nav-drop">
+          <button type="button" class="nav-drop-btn active" aria-expanded="false" aria-controls="nav-commercial">Commercial <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg></button>
+          <div class="nav-drop-menu" id="nav-commercial">
+          <a href="commercial-retail.html">Retail &amp; Commercial</a>
+          <a href="commercial-industrial.html" class="active" aria-current="page">Industrial &amp; Warehouse</a>
+          <a href="commercial-multifamily.html">Multifamily &amp; HOA</a>
+          </div>
+        </div>
         <a href="results.html">Results</a>
         <a href="service-area.html">Service Area</a>
         <a href="faq.html">FAQ</a>
+        <a href="about.html">About</a>
         <a href="quote.html" class="btn btn-primary btn-sm nav-cta">Free Estimate</a>
       </nav>
       <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
@@ -44,13 +52,13 @@
 
   <main>
     <section class="page-head banner">
-      <img class="page-bg" src="images/commercial-hero.jpg" alt="" />
+      <img class="page-bg" src="images/industrial-hero.jpg" alt="" />
       <div class="page-shade" aria-hidden="true"></div>
       <div class="container">
         <div>
-          <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span aria-current="page">Commercial</span></nav>
-          <h1>First impressions, every <em>day.</em></h1>
-          <p class="lead">Clean properties attract customers and tenants. We keep storefronts, office parks and multi-family properties looking sharp, on a schedule that works around your business.</p>
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Commercial</span><span>/</span><span aria-current="page">Industrial &amp; Warehouse</span></nav>
+          <h1>Big buildings, <em>clean.</em></h1>
+          <p class="lead">Warehouses, distribution centers and industrial sites take a beating. We clear away the grime, exhaust and oil that build up on shop floors, large exteriors and high-traffic yards.</p>
           <div class="actions">
             <a href="quote.html?type=Commercial" class="btn btn-primary">Get a Free Estimate <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
             <a href="tel:+19733496750" class="btn btn-outline">Call (973) 349-6750</a>
@@ -59,52 +67,59 @@
       </div>
     </section>
 
-    <section class="section section-slate">
+    <section class="section section-graphite">
       <div class="container">
-        <div class="sec-head reveal">
-          <p class="tag">Commercial services</p>
-          <h2>Built for <em>businesses.</em></h2>
+        <div class="ledger-head reveal">
+          <p class="tag">Industrial &amp; warehouse services</p>
+          <h2>Made for <em>scale.</em></h2>
+          <p class="sub">Inside and out, from the shop floor to the truck yard, cleaned around your shifts.</p>
         </div>
-        <div class="features features-numbered">
-          <div class="feature reveal">
-            <h3>Storefronts &amp; entryways</h3>
-            <p>Spotless sidewalks, glass and facades that welcome customers in.</p>
-          </div>
-          <div class="feature reveal">
-            <h3>Building washing</h3>
-            <p>Office buildings, retail centers and multi-family exteriors, washed safely.</p>
-          </div>
-          <div class="feature reveal">
-            <h3>Concrete &amp; sidewalks</h3>
-            <p>Gum, grime and stain removal for high-traffic walkways.</p>
-          </div>
-          <div class="feature reveal">
-            <h3>Dumpster pads</h3>
+        <ol class="ledger">
+          <li class="ledger-row reveal">
+            <span class="ledger-num">01</span>
+            <h3>Warehouse floors</h3>
+            <p>Concrete shop and warehouse floors scrubbed free of oil, dust and tire marks.</p>
+          </li>
+          <li class="ledger-row reveal">
+            <span class="ledger-num">02</span>
+            <h3>Metal &amp; tilt-up walls</h3>
+            <p>Large exterior walls and metal panels, washed at the right pressure for the surface.</p>
+          </li>
+          <li class="ledger-row reveal">
+            <span class="ledger-num">03</span>
+            <h3>Loading docks</h3>
+            <p>Dock aprons, bumpers and doors cleared of oil, rubber marks and debris.</p>
+          </li>
+          <li class="ledger-row reveal">
+            <span class="ledger-num">04</span>
+            <h3>Truck yards &amp; lots</h3>
+            <p>Oil and fluid stain treatment for parking lots and truck courts.</p>
+          </li>
+          <li class="ledger-row reveal">
+            <span class="ledger-num">05</span>
+            <h3>Dumpster &amp; compactor pads</h3>
             <p>Sanitizing cleans that cut odors and keep pests away.</p>
-          </div>
-          <div class="feature reveal">
-            <h3>Parking areas &amp; garages</h3>
-            <p>Oil-stain treatment and wash-downs for lots and garages.</p>
-          </div>
-          <div class="feature reveal">
+          </li>
+          <li class="ledger-row reveal">
+            <span class="ledger-num">06</span>
             <h3>Recurring maintenance</h3>
-            <p>Weekly, monthly or seasonal plans so your property always looks its best.</p>
-          </div>
-        </div>
+            <p>Scheduled cleanings so your site stays clean between inspections.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
     <section class="section section-alt section-slate-deep">
       <div class="container photo-band">
         <div class="reveal"><figure class="frame">
-              <img src="images/storefront-washing.jpg" alt="Technician pressure washing the sidewalk in front of a retail storefront" loading="lazy" />
+              <img src="images/industrial-loading-dock.jpg" alt="Technician pressure washing oil stains off the concrete at a warehouse loading dock" loading="lazy" />
             </figure></div>
         <div class="reveal">
-          <p class="tag">Built around your business</p>
-          <h2>We work when you <em>don't.</em></h2>
-          <p class="sub">Early mornings, evenings and weekends, so customers and tenants are never disrupted.</p>
-          <ul class="checks"><li>After-hours and weekend scheduling</li><li>Recurring service plans</li><li>Retail, restaurants, offices, HOAs and property managers</li><li>Single sites or multiple locations</li></ul>
-          <div class="actions"><a href="quote.html?type=Commercial" class="btn btn-primary">Free estimate for my property <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a></div>
+          <p class="tag">Built around your operation</p>
+          <h2>No downtime for <em>your floor.</em></h2>
+          <p class="sub">We schedule around shifts and deliveries, so trucks keep moving and work keeps going.</p>
+          <ul class="checks"><li>Off-shift and weekend scheduling</li><li>Recurring service plans</li><li>Warehouses, distribution and manufacturing</li><li>Single sites or multiple locations</li></ul>
+          <div class="actions"><a href="quote.html?type=Commercial" class="btn btn-primary">Free estimate for my facility <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a></div>
         </div>
       </div>
     </section>
@@ -143,10 +158,13 @@
           <h5>Company</h5>
           <ul>
             <li><a href="residential.html">Residential</a></li>
-            <li><a href="commercial.html">Commercial</a></li>
+            <li><a href="commercial-retail.html">Retail &amp; Commercial</a></li>
+            <li><a href="commercial-industrial.html">Industrial &amp; Warehouse</a></li>
+            <li><a href="commercial-multifamily.html">Multifamily &amp; HOA</a></li>
             <li><a href="results.html">Results</a></li>
             <li><a href="service-area.html">Service Area</a></li>
             <li><a href="faq.html">FAQ</a></li>
+            <li><a href="about.html">About</a></li>
             <li><a href="quote.html">Free Estimate</a></li>
           </ul>
         </div>
@@ -166,6 +184,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>

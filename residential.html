@@ -18,7 +18,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
   <link rel="icon" href="images/logo/rmr-icon-black.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="images/logo/rmr-icon-black-512.png" />
-  <link rel="stylesheet" href="styles.css?v=14" />
+  <link rel="stylesheet" href="styles.css?v=21" />
 </head>
 <body>
 
@@ -30,10 +30,18 @@
       <nav class="nav-links" id="nav-links" aria-label="Main">
         <a href="services.html">Services</a>
         <a href="residential.html" class="active" aria-current="page">Residential</a>
-        <a href="commercial.html">Commercial</a>
+        <div class="nav-drop">
+          <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="nav-commercial">Commercial <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg></button>
+          <div class="nav-drop-menu" id="nav-commercial">
+          <a href="commercial-retail.html">Retail &amp; Commercial</a>
+          <a href="commercial-industrial.html">Industrial &amp; Warehouse</a>
+          <a href="commercial-multifamily.html">Multifamily &amp; HOA</a>
+          </div>
+        </div>
         <a href="results.html">Results</a>
         <a href="service-area.html">Service Area</a>
         <a href="faq.html">FAQ</a>
+        <a href="about.html">About</a>
         <a href="quote.html" class="btn btn-primary btn-sm nav-cta">Free Estimate</a>
       </nav>
       <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
@@ -132,18 +140,18 @@
         <div class="reviews">
           <figure class="review reveal">
             <div class="review-stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg></div>
-            <blockquote>"Paste review #1 here. Keep it to two or three sentences about what we cleaned and how it turned out."</blockquote>
-            <figcaption><strong>Customer Name</strong><span>Town, NJ &middot; House Washing</span></figcaption>
+            <blockquote>&ldquo;Adam &amp; RJ power washed my house, deck &amp; walkways. They did a great job. They also put out 45 bags of mulch. I had them back to clean my gutters. I&rsquo;m a realtor and I had them power wash two of my listings. They really did a great job and my clients were very happy. They are two hard working college students. Give them a try &ndash; you won&rsquo;t be disappointed!&rdquo;</blockquote>
+            <figcaption><strong>Liz H.</strong><span>Verified HomeAdvisor review &middot; Jun 2025</span></figcaption>
           </figure>
           <figure class="review reveal">
             <div class="review-stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg></div>
-            <blockquote>"Paste review #2 here. Keep it to two or three sentences about what we cleaned and how it turned out."</blockquote>
-            <figcaption><strong>Customer Name</strong><span>Town, NJ &middot; House Washing</span></figcaption>
+            <blockquote>&ldquo;Yes, there were several projects; big wrap around deck and railings, teak table and 6 matching chairs, stone patio around pool, bluestone walkway to front door, white azek privacy fencing and 2 double gates, metal frame outdoor table with stone inset panels plus 8 metal chair frames. They did an excellent job in a timely way and their pricing was reasonable. Highly recommend!&rdquo;</blockquote>
+            <figcaption><strong>Michael K.</strong><span>Verified HomeAdvisor review &middot; Jun 2025</span></figcaption>
           </figure>
           <figure class="review reveal">
             <div class="review-stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg><svg viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" /></svg></div>
-            <blockquote>"Paste review #3 here. Keep it to two or three sentences about what we cleaned and how it turned out."</blockquote>
-            <figcaption><strong>Customer Name</strong><span>Town, NJ &middot; House Washing</span></figcaption>
+            <blockquote>&ldquo;RMR did a professional job without the professional cost. They worked on the exterior of the house until it looked great and I was pleased. I would definitely use them again.&rdquo;</blockquote>
+            <figcaption><strong>Richard B.</strong><span>Verified HomeAdvisor review &middot; Jun 2025</span></figcaption>
           </figure>
         </div>
       </div>
@@ -183,10 +191,13 @@
           <h5>Company</h5>
           <ul>
             <li><a href="residential.html">Residential</a></li>
-            <li><a href="commercial.html">Commercial</a></li>
+            <li><a href="commercial-retail.html">Retail &amp; Commercial</a></li>
+            <li><a href="commercial-industrial.html">Industrial &amp; Warehouse</a></li>
+            <li><a href="commercial-multifamily.html">Multifamily &amp; HOA</a></li>
             <li><a href="results.html">Results</a></li>
             <li><a href="service-area.html">Service Area</a></li>
             <li><a href="faq.html">FAQ</a></li>
+            <li><a href="about.html">About</a></li>
             <li><a href="quote.html">Free Estimate</a></li>
           </ul>
         </div>
@@ -206,6 +217,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>

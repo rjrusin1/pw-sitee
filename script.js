@@ -18,6 +18,26 @@
   toggle.addEventListener("click", () => setMenu(!document.body.classList.contains("menu-open")));
   document.querySelectorAll(".nav-links a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
 
+  // Commercial dropdown: tap/click toggles; hover opens on desktop
+  document.querySelectorAll(".nav-drop").forEach((drop) => {
+    const btn = drop.querySelector(".nav-drop-btn");
+    const set = (open) => {
+      drop.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", String(open));
+    };
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      set(!drop.classList.contains("open"));
+    });
+    const hover = matchMedia("(hover: hover) and (min-width: 921px)");
+    drop.addEventListener("mouseenter", () => hover.matches && set(true));
+    drop.addEventListener("mouseleave", () => hover.matches && set(false));
+    document.addEventListener("click", (e) => { if (!drop.contains(e.target)) set(false); });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && drop.classList.contains("open")) { set(false); btn.focus(); }
+    });
+  });
+
   // Header wash animation: skip it (and its grime) for reduced-motion users
   if (reducedMotion) document.querySelectorAll(".page-bg .dirt").forEach((g) => g.remove());
 
