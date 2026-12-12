@@ -137,24 +137,33 @@
         return;
       }
 
-      // Hand off to the visitor's email app
+      // Send straight to Netlify Forms, which emails the request to us
       const data = new FormData(form);
       const services = data.getAll("services");
-      const body = [
-        `Property type: ${data.get("type")}`,
-        `Name: ${data.get("name")}`,
-        `Phone: ${data.get("phone")}`,
-        `Email: ${data.get("email")}`,
-        `Town / ZIP: ${data.get("town")}`,
-        `Services: ${services.length ? services.join(", ") : "Not sure yet"}`,
-        "",
-        data.get("message") || "",
-      ].join("\n");
-      const subject = `Free estimate request: ${data.get("type")} – ${data.get("town")}`;
-      window.location.href = `mailto:${QUOTE_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      data.set("services", services.length ? services.join(", ") : "Not sure yet");
+      data.set("subject", `Free estimate request: ${data.get("type")} – ${data.get("town")}`);
 
-      status.className = "form-status ok";
-      status.textContent = "Thanks! Your email app should open with your request ready to send.";
+      const button = form.querySelector('button[type="submit"]');
+      button.disabled = true;
+      status.className = "form-status";
+      status.textContent = "Sending...";
+
+      fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(data).toString(),
+      })
+        .then((res) => {
+          if (!res.ok) throw new Error(res.status);
+          form.reset();
+          status.className = "form-status ok";
+          status.textContent = "Thanks! Your request is in. We'll get back to you soon, usually the same day.";
+        })
+        .catch(() => {
+          status.className = "form-status err";
+          status.innerHTML = `Sorry, that didn't go through. Please call <a href="tel:+19733781901">(973) 378-1901</a> or email <a href="mailto:${QUOTE_EMAIL}">${QUOTE_EMAIL}</a>.`;
+        })
+        .finally(() => { button.disabled = false; });
     });
     form.querySelectorAll("input[required]").forEach((input) =>
       input.addEventListener("input", () => input.classList.remove("invalid"))
