@@ -176,6 +176,7 @@ h1 em, h2 em, .hl {
 .nav-links .nav-drop-menu a:not(.btn):hover, .nav-links .nav-drop-menu a.active:not(.btn) { background: var(--mist); color: var(--ink); }
 .band-solo { max-width: 720px; }
 
+.nav-back { display: none; }
 .nav-toggle {
   display: none; background: none; border: 0; cursor: pointer;
   width: 44px; height: 44px; padding: 13px 10px; margin-right: -10px;
@@ -728,14 +729,29 @@ h1 em, h2 em, .hl {
 }
 
 @media (max-width: 920px) {
+  /* Solid header on mobile: a backdrop-filter would trap the fixed menu inside the header bar */
+  .site-header { backdrop-filter: none; -webkit-backdrop-filter: none; background: #fff; }
   .nav-toggle { display: block; position: relative; z-index: 2; }
+  /* Full-screen menu page */
   .nav-links {
-    position: fixed; inset: 0; z-index: 1; height: 100vh; height: 100dvh;
+    position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 100;
+    width: 100%; height: 100vh; height: 100dvh;
     flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 6px;
-    padding: calc(var(--header-h) + 24px) 28px 40px; background: #fff;
+    padding: 0 24px calc(40px + env(safe-area-inset-bottom)); background: #fff;
     overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
-    opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s;
+    opacity: 0; visibility: hidden; transform: translateX(16px);
+    transition: opacity .25s, visibility .25s, transform .25s var(--ease);
   }
+  body.menu-open .nav-links { transform: none; }
+  body.menu-open .nav-toggle { visibility: hidden; }
+  .nav-back {
+    position: sticky; top: 0; z-index: 1; flex: none;
+    display: flex; align-items: center; gap: 10px;
+    width: calc(100% + 48px); min-height: var(--header-h); margin: 0 -24px 20px; padding: env(safe-area-inset-top) 24px 0;
+    background: #fff; border: 0; border-bottom: var(--line); cursor: pointer;
+    font: 600 17px/1 var(--body); color: var(--ink); text-align: left;
+  }
+  .nav-back svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .nav-links a:not(.btn) { font: 700 34px/1.25 var(--display); letter-spacing: -.035em; color: var(--ink); padding: 4px 0; }
   .nav-links a:not(.btn)::after { display: none; }
   .nav-links a.active:not(.btn) { font-family: var(--accent); font-style: italic; font-weight: 400; letter-spacing: -.01em; }
@@ -753,8 +769,6 @@ h1 em, h2 em, .hl {
   .nav-links .nav-cta { margin-top: 28px; min-height: 52px; padding: 0 28px; font-size: 16px; }
   body.menu-open .nav-links { opacity: 1; visibility: visible; }
   body.menu-open { overflow: hidden; }
-  /* The header's blur would trap the fixed menu inside the header bar; drop it while the menu is open */
-  body.menu-open .site-header { backdrop-filter: none; -webkit-backdrop-filter: none; background: #fff; }
   body.menu-open .nav-toggle span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
   body.menu-open .nav-toggle span:nth-child(2) { opacity: 0; }
   body.menu-open .nav-toggle span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }

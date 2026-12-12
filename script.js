@@ -17,6 +17,10 @@
   };
   toggle.addEventListener("click", () => setMenu(!document.body.classList.contains("menu-open")));
   document.querySelectorAll(".nav-links a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+  document.querySelector(".nav-back")?.addEventListener("click", () => { setMenu(false); toggle.focus(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && document.body.classList.contains("menu-open")) { setMenu(false); toggle.focus(); }
+  });
 
   // Commercial dropdown: tap/click toggles; hover opens on desktop
   document.querySelectorAll(".nav-drop").forEach((drop) => {
