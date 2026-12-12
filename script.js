@@ -1,5 +1,7 @@
 (() => {
   const QUOTE_EMAIL = "rmrpowerwash@gmail.com";
+  // Web3Forms public access key (safe to ship in client code); requests are emailed to QUOTE_EMAIL
+  const WEB3FORMS_KEY = "ddfd76c4-e632-4ec0-bc87-e744a8fd89e6";
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   // Header background on scroll
@@ -137,24 +139,37 @@
         return;
       }
 
-      // Send straight to Netlify Forms, which emails the request to us
+      // Send straight to Web3Forms, which emails the request to us
       const data = new FormData(form);
       const services = data.getAll("services");
-      data.set("services", services.length ? services.join(", ") : "Not sure yet");
-      data.set("subject", `Free estimate request: ${data.get("type")} – ${data.get("town")}`);
+      const payload = {
+        access_key: WEB3FORMS_KEY,
+        subject: `Free estimate request: ${data.get("type")} – ${data.get("town")}`,
+        from_name: "RMR Powerwash website",
+        replyto: data.get("email"),
+        botcheck: form.querySelector('[name="botcheck"]').checked,
+        "Property type": data.get("type"),
+        Name: data.get("name"),
+        Phone: data.get("phone"),
+        Email: data.get("email"),
+        "Town / ZIP": data.get("town"),
+        Services: services.length ? services.join(", ") : "Not sure yet",
+        Notes: data.get("message") || "",
+      };
 
       const button = form.querySelector('button[type="submit"]');
       button.disabled = true;
       status.className = "form-status";
       status.textContent = "Sending...";
 
-      fetch("/", {
+      fetch("https://api.web3forms.com/submit", {
         method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams(data).toString(),
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(payload),
       })
-        .then((res) => {
-          if (!res.ok) throw new Error(res.status);
+        .then((res) => res.json())
+        .then((json) => {
+          if (!json.success) throw new Error(json.message);
           form.reset();
           status.className = "form-status ok";
           status.textContent = "Thanks! Your request is in. We'll get back to you soon, usually the same day.";

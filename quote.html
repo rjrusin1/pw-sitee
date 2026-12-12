@@ -66,10 +66,8 @@
           <ul class="checks quote-checks"><li>Free, no-obligation estimate</li><li>Usually a reply the same day</li><li>Fully insured</li><li>Satisfaction guaranteed</li></ul>
         </div>
 
-        <form class="quote-form" id="quote-form" name="estimate" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
-          <input type="hidden" name="form-name" value="estimate" />
-          <input type="hidden" name="subject" value="New estimate request" />
-          <p hidden><label>Leave this empty: <input name="bot-field" /></label></p>
+        <form class="quote-form" id="quote-form" novalidate>
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none" />
           <p class="form-title">Estimate request</p>
           <div class="seg" role="radiogroup" aria-label="Property type">
             <input type="radio" name="type" id="t-res" value="Residential" checked />
@@ -148,6 +146,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
