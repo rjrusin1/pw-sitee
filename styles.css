@@ -137,6 +137,7 @@ h1 em, h2 em, .hl {
 .nav { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); }
 
 .logo { display: inline-flex; align-items: center; gap: 11px; color: var(--ink); }
+.logo-img { display: block; height: 54px; width: auto; }
 .logo-name { font: 800 21px/1 var(--display); letter-spacing: -.035em; white-space: nowrap; }
 .logo-name span { font-weight: 500; letter-spacing: -.02em; margin-left: .25em; }
 
@@ -688,6 +689,7 @@ h1 em, h2 em, .hl {
 }
 .footer-word .logo-seal { flex: none; display: block; width: 1.45em; height: 1.45em; border-radius: 50%; box-shadow: 0 0 0 2px #fff; }
 .footer-word .logo-name { font-size: 1em; letter-spacing: -.045em; }
+.footer-logo { display: block; height: 56px; width: auto; filter: grayscale(1) brightness(.6) contrast(6); }
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 40px; }
 .footer-blurb { max-width: 320px; margin-bottom: 28px; font-size: 15.5px; }
 .site-footer h5 { font: 600 11px/1 var(--body); letter-spacing: .16em; text-transform: uppercase; color: #fff; margin-bottom: 20px; }
@@ -695,11 +697,11 @@ h1 em, h2 em, .hl {
 .site-footer ul a { transition: color .15s ease; }
 .site-footer ul a:hover { color: #fff; }
 .footer-bottom {
-  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  display: flex; align-items: center; flex-wrap: wrap; gap: 10px 18px;
   margin-top: 72px; padding-top: 26px; border-top: 1px solid rgba(255, 255, 255, .1);
   font-size: 13px; color: rgba(255, 255, 255, .45);
 }
-.footer-bottom a { transition: color .15s ease; }
+.footer-bottom a { transition: color .15s ease; margin-left: auto; }
 .footer-bottom a:hover { color: #fff; }
 
 /* ===== Reveal on scroll ===== */
@@ -781,6 +783,7 @@ h1 em, h2 em, .hl {
   body { font-size: 16px; }
   .container { width: calc(100% - 40px); }
   .logo-name { font-size: 19px; }
+  .logo-img { height: 48px; }
 
   .hero { min-height: 640px; padding: 140px 0 56px; }
   .hero h1 { font-size: 52px; margin-bottom: 22px; }
