@@ -329,7 +329,7 @@ h1 em, h2 em, .hl {
 .svc-card-cta p { color: rgba(255, 255, 255, .66); }
 .svc-card-cta .svc-more { margin-top: 0; }
 .svc-card-cta .svc-card-body { justify-content: center; }
-.svc-cta-seal { width: 168px; height: 168px; margin-bottom: 28px; }
+.svc-cta-seal { width: 200px; height: auto; margin-bottom: 28px; }
 
 /* ===== Panels (home: residential / commercial) ===== */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
@@ -689,7 +689,7 @@ h1 em, h2 em, .hl {
 }
 .footer-word .logo-seal { flex: none; display: block; width: 1.45em; height: 1.45em; border-radius: 50%; box-shadow: 0 0 0 2px #fff; }
 .footer-word .logo-name { font-size: 1em; letter-spacing: -.045em; }
-.footer-logo { display: block; height: 56px; width: auto; filter: grayscale(1) brightness(.6) contrast(6); }
+.footer-logo { display: block; height: 56px; width: auto; }
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 40px; }
 .footer-blurb { max-width: 320px; margin-bottom: 28px; font-size: 15.5px; }
 .site-footer h5 { font: 600 11px/1 var(--body); letter-spacing: .16em; text-transform: uppercase; color: #fff; margin-bottom: 20px; }
